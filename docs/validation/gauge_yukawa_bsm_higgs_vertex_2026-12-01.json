@@ -1,0 +1,382 @@
+{
+  "campaign_id": "w20-bsm-higgs-portal-vertex",
+  "candidate_results": [
+    {
+      "case_id": "precision-Q|singlet-mass=1000",
+      "delta_amplitude_over_tree": -6.131286402555491e-11,
+      "delta_partial_width_over_tree": -1.2262572805110982e-10,
+      "delta_width_analytic_reference": -1.2262572805110935e-10,
+      "delta_width_heavy_mass_limit": -1.226112902737136e-10,
+      "inputs_gev": {
+        "higgs_mass": 24.262891,
+        "scale": 91.1876,
+        "singlet_mass": 1000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 3.045065116611413e+21,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 3.045065116611413e+21,
+            "dirac_species_with_color_and_isospin": 6,
+            "multiplet": "Q",
+            "tadpole_gev3": -4.082750781304798e+22
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -4.082750781304798e+22
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.226257280511098e-10,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-Q|singlet-mass=100000",
+      "delta_amplitude_over_tree": -6.130564585865481e-15,
+      "delta_partial_width_over_tree": -1.2261129171730963e-14,
+      "delta_width_analytic_reference": -1.2261129171730922e-14,
+      "delta_width_heavy_mass_limit": -1.226112902737136e-14,
+      "inputs_gev": {
+        "higgs_mass": 24.262891,
+        "scale": 91.1876,
+        "singlet_mass": 100000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 3.045065116611413e+21,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 3.045065116611413e+21,
+            "dirac_species_with_color_and_isospin": 6,
+            "multiplet": "Q",
+            "tadpole_gev3": -4.082750781304798e+22
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -4.082750781304798e+22
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2261129171730961e-14,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-Q|singlet-mass=1e+08",
+      "delta_amplitude_over_tree": -6.130564513685772e-21,
+      "delta_partial_width_over_tree": -1.2261129027371544e-20,
+      "delta_width_analytic_reference": -1.2261129027371503e-20,
+      "delta_width_heavy_mass_limit": -1.226112902737136e-20,
+      "inputs_gev": {
+        "higgs_mass": 24.262891,
+        "scale": 91.1876,
+        "singlet_mass": 100000000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 3.045065116611413e+21,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 3.045065116611413e+21,
+            "dirac_species_with_color_and_isospin": 6,
+            "multiplet": "Q",
+            "tadpole_gev3": -4.082750781304798e+22
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -4.082750781304798e+22
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2261129027371542e-20,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-U|singlet-mass=1000",
+      "delta_amplitude_over_tree": -6.131287929625691e-11,
+      "delta_partial_width_over_tree": -1.2262575859251383e-10,
+      "delta_width_analytic_reference": -1.226257585925134e-10,
+      "delta_width_heavy_mass_limit": -1.226113208103316e-10,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 1000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 1522018499341424.2,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 1522018499341424.2,
+            "dirac_species_with_color_and_isospin": 3,
+            "multiplet": "U",
+            "tadpole_gev3": -1.3397707310679466e+16
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -1.3397707310679466e+16
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.226257585925138e-10,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-U|singlet-mass=100000",
+      "delta_amplitude_over_tree": -6.130566112696405e-15,
+      "delta_partial_width_over_tree": -1.226113222539281e-14,
+      "delta_width_analytic_reference": -1.226113222539277e-14,
+      "delta_width_heavy_mass_limit": -1.226113208103316e-14,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 100000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 1522018499341424.2,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 1522018499341424.2,
+            "dirac_species_with_color_and_isospin": 3,
+            "multiplet": "U",
+            "tadpole_gev3": -1.3397707310679466e+16
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -1.3397707310679466e+16
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2261132225392807e-14,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-U|singlet-mass=1e+08",
+      "delta_amplitude_over_tree": -6.130566040516672e-21,
+      "delta_partial_width_over_tree": -1.2261132081033344e-20,
+      "delta_width_analytic_reference": -1.2261132081033303e-20,
+      "delta_width_heavy_mass_limit": -1.226113208103316e-20,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 100000000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 1522018499341424.2,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 1522018499341424.2,
+            "dirac_species_with_color_and_isospin": 3,
+            "multiplet": "U",
+            "tadpole_gev3": -1.3397707310679466e+16
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -1.3397707310679466e+16
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.226113208103334e-20,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-L|singlet-mass=1000",
+      "delta_amplitude_over_tree": -6.131288571863358e-11,
+      "delta_partial_width_over_tree": -1.2262577143726715e-10,
+      "delta_width_analytic_reference": -1.2262577143726669e-10,
+      "delta_width_heavy_mass_limit": -1.2261133365357258e-10,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 1000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 1013541753.9796084,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 1013541753.9796084,
+            "dirac_species_with_color_and_isospin": 2,
+            "multiplet": "L",
+            "tadpole_gev3": -4254261897.6640415
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -4254261897.6640415
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2262577143726713e-10,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-L|singlet-mass=100000",
+      "delta_amplitude_over_tree": -6.130566754858462e-15,
+      "delta_partial_width_over_tree": -1.2261133509716924e-14,
+      "delta_width_analytic_reference": -1.2261133509716883e-14,
+      "delta_width_heavy_mass_limit": -1.226113336535726e-14,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 100000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 1013541753.9796084,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 1013541753.9796084,
+            "dirac_species_with_color_and_isospin": 2,
+            "multiplet": "L",
+            "tadpole_gev3": -4254261897.6640415
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -4254261897.6640415
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2261133509716923e-14,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-L|singlet-mass=1e+08",
+      "delta_amplitude_over_tree": -6.130566682678721e-21,
+      "delta_partial_width_over_tree": -1.2261133365357443e-20,
+      "delta_width_analytic_reference": -1.2261133365357402e-20,
+      "delta_width_heavy_mass_limit": -1.2261133365357259e-20,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 100000000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 1013541753.9796084,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 1013541753.9796084,
+            "dirac_species_with_color_and_isospin": 2,
+            "multiplet": "L",
+            "tadpole_gev3": -4254261897.6640415
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -4254261897.6640415
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2261133365357441e-20,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-E|singlet-mass=1000",
+      "delta_amplitude_over_tree": -6.131289362467424e-11,
+      "delta_partial_width_over_tree": -1.2262578724934848e-10,
+      "delta_width_analytic_reference": -1.22625787249348e-10,
+      "delta_width_heavy_mass_limit": -1.2261134946379223e-10,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 1000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 506612.13693659304,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 506612.13693659304,
+            "dirac_species_with_color_and_isospin": 1,
+            "multiplet": "E",
+            "tadpole_gev3": -959947.0954877911
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -959947.0954877911
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2262578724934848e-10,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-E|singlet-mass=100000",
+      "delta_amplitude_over_tree": -6.130567545369453e-15,
+      "delta_partial_width_over_tree": -1.2261135090738906e-14,
+      "delta_width_analytic_reference": -1.2261135090738866e-14,
+      "delta_width_heavy_mass_limit": -1.2261134946379222e-14,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 100000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 506612.13693659304,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 506612.13693659304,
+            "dirac_species_with_color_and_isospin": 1,
+            "multiplet": "E",
+            "tadpole_gev3": -959947.0954877911
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -959947.0954877911
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2261135090738906e-14,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-E|singlet-mass=1e+08",
+      "delta_amplitude_over_tree": -6.130567473189703e-21,
+      "delta_partial_width_over_tree": -1.2261134946379406e-20,
+      "delta_width_analytic_reference": -1.2261134946379366e-20,
+      "delta_width_heavy_mass_limit": -1.2261134946379223e-20,
+      "inputs_gev": {
+        "higgs_mass": 24.262892,
+        "scale": 91.1876,
+        "singlet_mass": 100000000.0,
+        "vev": 246.21965
+      },
+      "singlet_vacuum": {
+        "d_total_tadpole_d_log_scale_gev3": 506612.13693659304,
+        "fermion_terms": [
+          {
+            "d_tadpole_d_log_scale_gev3": 506612.13693659304,
+            "dirac_species_with_color_and_isospin": 1,
+            "multiplet": "E",
+            "tadpole_gev3": -959947.0954877911
+          }
+        ],
+        "nonzero_linear_counterterm_required": true,
+        "total_tadpole_gev3": -959947.0954877911
+      },
+      "status": "PORTAL_ONLY_COMPLETE",
+      "w19_higgs_field_counterterm": -1.2261134946379406e-20,
+      "w19_status": "BSM_ONE_LOOP_ON_SHELL_COMPLETE"
+    },
+    {
+      "case_id": "precision-zero-gauge-control|singlet-mass=1000",
+      "status": "UPSTREAM_FAILURE",
+      "w19_status": "UPSTREAM_FAILURE"
+    },
+    {
+      "case_id": "precision-zero-gauge-control|singlet-mass=100000",
+      "status": "UPSTREAM_FAILURE",
+      "w19_status": "UPSTREAM_FAILURE"
+    },
+    {
+      "case_id": "precision-zero-gauge-control|singlet-mass=1e+08",
+      "status": "UPSTREAM_FAILURE",
+      "w19_status": "UPSTREAM_FAILURE"
+    }
+  ],
+  "experimental_comparison_performed": false,
+  "fit_performed": false,
+  "ranking_performed": false,
+  "scope": "one-loop singlet portal contribution to hff at fixed inputs, below pair threshold",
+  "selection_performed": false,
+  "source_sha256_canonical_json": {
+    "w17": "6a422ad33667b7a3d735519e9e3829f66d99b1c8805b638db996626f2af56135",
+    "w19": "8db10c8deafb012070926b01e9274d61f231d0004419fa0d098b4c72eeb8e39b"
+  },
+  "status_counts": {
+    "PORTAL_ONLY_COMPLETE": 12,
+    "UPSTREAM_FAILURE": 3
+  },
+  "target_blind": true
+}

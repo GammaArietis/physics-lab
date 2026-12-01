@@ -1,5 +1,10 @@
 # W19 — one-loop BSM on-shell pole-sector closure
 
+The [W20 follow-up](W20_BSM_HIGGS_PORTAL_VERTEX.md) found a missing singlet
+tadpole when the Yukawa interaction coexists with an explicit vector-like
+mass. The closure described below applies to the implemented reduced pole
+conditions. Full-theory vacuum renormalization is open.
+
 ## Result
 
 W19 closes the one-loop on-shell renormalization conditions for every

@@ -43,7 +43,8 @@ Status baseline: report v23, dated 26 October 2026, plus the post-v23 Phase
 | W14 threshold-resolved IR/EFT | `COMPLETE`; explicit multiplet thresholds, piecewise active-representation running and continuous dimensionless UV→IR matching; 4 `COMPLETE`, 1 `ZERO_PROTECTED`; finite threshold corrections and NNLO matching remain open |
 | W17 BSM threshold matching control | `COMPLETE`; 15 target-blind cases (five W15 candidates × three singlet masses) retained; canonical one-loop \(\overline{MS}\) threshold shifts are zero, 12 SMDR projections complete and 3 gauge-null controls time out; no fitting, ranking, selection or experimental comparison; full BSM self-energies remain open |
 | W18 BSM one-loop self-energy backend | `COMPLETE`; 15 W17 cases retained, 12 finite one-loop BSM two-point evaluations complete and 3 upstream zero-gauge failures isolated; Higgs mass-parameter subtraction, wave-function derivatives and vector-like gauge polarizations recorded; no full on-shell/two-loop claim, fitting, ranking, selection or experimental comparison |
-| W19 BSM one-loop on-shell pole-sector closure | `COMPLETE`; 15 cases retained, 12 one-loop OS/MSbar mixed closures complete and 3 upstream zero-gauge controls isolated; tadpole, masses, residues, Z-gamma mixing, Thomson charge, singlet and vector-like fermion conditions recorded; couplings remain explicitly MSbar and no three-point/two-loop claim |
+| W19 BSM one-loop pole-sector control | 15 cases retained, 12 reduced OS/MSbar evaluations and 3 upstream zero-gauge failures. W20 found a missing singlet one-point condition in the full model. |
+| W20 Higgs portal amplitude | 12 portal-only corrections to the relative h-to-fermion partial width, 3 upstream failures, analytical and heavy-mass checks complete. All 12 evaluated cases require a singlet tadpole counterterm. |
 | W16 W15→SMDR target-blind matching | `COMPLETE`; all five W15 candidates retained and projected through official SMDR v1.3: four `SMDR_COMPLETE`, one isolated `BACKEND_FAILURE` for the exactly-zero-gauge control; no fitting, ranking, selection or experimental comparison; finite BSM threshold corrections and new-sector self-energies remain outside pure-SM SMDR |
 | W15 gauge–Yukawa precision-control pipeline | `COMPLETE`; five target-blind candidates, four `COMPLETE` and one `ZERO_PROTECTED`; representation-derived vector-like gauge terms at two-loop control, reduced one-loop matter block, fixed points and critical exponents retained; SMDR pole matching remains the next gate |
 | GitHub CI verification | Run #96 `SUCCESS` on Python 3.11 and 3.12 after the canonical W17 threshold-matching correction |
@@ -373,3 +374,9 @@ The archived report is `docs/validation/gauge_yukawa_bsm_self_energy_2026-11-16.
 W19 closes the one-loop on-shell pole sector of the registered BSM action in a declared OS/MSbar mixed scheme. Tadpole, Higgs mass and residue, W/Z masses and residues, photon residue, Z-gamma mixing, Thomson charge, singlet mass/residue, and vector-like fermion masses/residues are all represented by explicit counterterms and renormalized on-shell residuals. Gauge, Yukawa and scalar couplings remain MSbar at the declared scale; this is the stated mixed scheme, not an unclaimed pure-OS three-point renormalization.
 
 The archived report is `docs/validation/gauge_yukawa_bsm_on_shell_2026-11-23.json`: 12 `BSM_ONE_LOOP_ON_SHELL_COMPLETE` cases and 3 retained `UPSTREAM_FAILURE` cases. No experimental comparison, fitting, ranking or selection was performed. GitHub Actions run #98 is green on Python 3.11 and 3.12.
+
+The [W20 follow-up](W20_BSM_HIGGS_PORTAL_VERTEX.md) verifies the Higgs
+field counterterm in the portal contribution to the fermion partial
+width. It also finds a nonzero singlet tadpole from the explicit
+vector-like mass and Yukawa coupling in every evaluated case. The W19
+status label is historical. Full-theory vacuum renormalization is open.
